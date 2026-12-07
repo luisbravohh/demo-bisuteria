@@ -370,7 +370,7 @@ useEffect(() => {
 
       {/* FOOTER */}
       <footer className="border-t border-stone-200 py-8 mt-8 text-center text-sm text-stone-500">
-        <p>© {new Date().getFullYear()} {NOMBRE_TIENDA}. Todos los derechos reservados.</p>
+        <p>© {NOMBRE_TIENDA}. Todos los derechos reservados.</p>
         <p className="mt-1 text-xs">
           Sitio web desarrollado por <span className="font-semibold text-stone-700">PhotonCoding</span>
         </p>
